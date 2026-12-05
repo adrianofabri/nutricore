@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NutriCore AI · Convite para profissionais de saúde</title>
+<meta name="description" content="Do cálculo metabólico ao plano alimentar visual em A4, com fotos dos alimentos, em poucos minutos. Convite com 10 planos para testar.">
+<meta property="og:title" content="Convite: teste o NutriCore AI com 10 planos">
+<meta property="og:description" content="Do cálculo metabólico ao plano alimentar visual em A4, com fotos dos alimentos, em poucos minutos.">
+<meta property="og:image" content="https://nutricoreai.app/convite/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://nutricoreai.app/convite/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F6F3EE">
+<link rel="icon" href="img/nc.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F3EE;--bg2:#EDE6DD;--card:#fff;--ink:#1D1B18;--mut:#5E584F;--line:#E2D9CA;--gold:#AD863B;--goldd:#8A6828;--dark:#1C2026;--wa:#1F9D55;--r:20px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Poppins,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.ey{color:var(--gold);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px}
+h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(32px,5.4vw,56px);font-weight:700}
+h2{font-size:clamp(26px,3.8vw,40px);font-weight:700}
+h3{font-size:20px;font-weight:600}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--mut);margin:18px 0 0}
+.gold{color:var(--gold)}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:14px;font:600 17px Poppins,system-ui,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(60,45,20,.12)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn.pri{background:var(--wa);border-color:var(--wa);color:#fff}
+.btn.gl{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn svg{width:22px;height:22px;flex:none}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.nota{font-size:14px;color:var(--mut);margin-top:12px}
+/* topo */
+.top{position:sticky;top:0;z-index:10;background:rgba(246,243,238,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca img{width:36px}
+.marca b{font-size:18px;font-weight:700;letter-spacing:.01em}
+.marca small{display:block;font-size:11px;color:var(--mut);line-height:1.2}
+.top .btn{min-height:44px;padding:0 16px;font-size:15px}
+/* hero */
+.hero{padding:56px 0 40px;border-top:5px solid var(--gold)}
+.hero .hg{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.selo{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--gold);color:var(--goldd);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;margin-bottom:18px;background:#fff}
+.palco{position:relative;min-height:540px}
+.palco .folha{position:absolute;right:0;top:10px;width:78%;border-radius:10px;box-shadow:0 24px 60px rgba(60,45,20,.22);transform:rotate(2.5deg)}
+.cel{position:relative;background:#111318;border-radius:44px;padding:12px;box-shadow:0 30px 70px rgba(20,15,5,.35);width:260px}
+.cel img{border-radius:33px}
+.palco .cel{position:absolute;left:0;bottom:0}
+.provas{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.prova{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.prova b{display:block;font-size:22px;color:var(--goldd)}
+.prova span{font-size:14px;color:var(--mut)}
+/* dor */
+.dor{background:var(--dark);color:#F7F6F2}
+.dor .lead{color:#B9BEC6}
+.dores{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.dores div{border:1px solid #343941;border-radius:var(--r);padding:24px;background:#22272E}
+.dores b{display:block;font-size:18px;margin-bottom:6px;color:#fff}
+.dores p{margin:0;color:#B9BEC6;font-size:15px}
+.virada{margin-top:34px;font-size:clamp(20px,2.6vw,26px);font-weight:600;color:#E6CF9F}
+/* passos */
+.passo{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-top:64px}
+.passo:nth-child(even) .txt{order:2}
+.num{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#fff;font-weight:700;margin-bottom:14px}
+.passo ul{padding:0;margin:18px 0 0;list-style:none}
+.passo li{position:relative;padding-left:30px;margin:10px 0;color:var(--mut)}
+.passo li::before{content:"";position:absolute;left:0;top:7px;width:18px;height:18px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
+.passo li b{color:var(--ink)}
+.tela{border-radius:16px;border:1px solid var(--line);box-shadow:0 18px 50px rgba(60,45,20,.16);background:#fff}
+.dupla{display:flex;gap:18px;justify-content:center;align-items:flex-end}
+.dupla .cel{width:230px}
+/* A4 */
+.a4{background:var(--bg2)}
+.folhas{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.folhas figure{margin:0}
+.folhas a{display:block;border-radius:10px;overflow:hidden;box-shadow:0 20px 50px rgba(60,45,20,.18);background:#fff}
+.folhas figcaption{font-size:14px;color:var(--mut);margin-top:10px;text-align:center}
+/* publicos */
+.pub{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+.pub article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.pub ul{margin:16px 0 0;padding-left:20px;color:var(--mut)}
+.pub li{margin:8px 0}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--goldd);margin-bottom:8px}
+/* recursos */
+.rec{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.rec div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.rec svg{width:30px;height:30px;color:var(--gold);margin-bottom:10px}
+.rec b{display:block;margin-bottom:4px}
+.rec p{margin:0;font-size:15px;color:var(--mut)}
+/* seguranca */
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.seg ul{padding:0;list-style:none;margin:0}
+.seg li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:14px 18px;margin-bottom:12px;font-size:15px;color:var(--mut)}
+.seg li b{color:var(--ink);display:block;font-size:16px}
+/* oferta */
+.oferta{background:var(--dark);color:#F7F6F2;border-radius:28px;padding:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.oferta .lead{color:#B9BEC6}
+.big{font-size:clamp(56px,9vw,96px);font-weight:700;line-height:1;color:#E6CF9F}
+.etapas{counter-reset:e;list-style:none;padding:0;margin:0}
+.etapas li{counter-increment:e;position:relative;padding:0 0 18px 52px;color:#D5D8DD}
+.etapas li::before{content:counter(e);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;border:1px solid var(--gold);color:#E6CF9F;display:grid;place-items:center;font-weight:600}
+.etapas b{color:#fff;display:block}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--mut);font-size:15px}
+/* final */
+.final{text-align:center}
+.final .ctas{justify-content:center}
+footer{border-top:1px solid var(--line);padding:32px 0 110px;font-size:13px;color:var(--mut)}
+footer .w{display:flex;gap:18px;align-items:flex-start}
+footer img{width:44px;flex:none}
+footer p{margin:0 0 6px}
+.fixo{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;display:none}
+.fixo .btn{width:100%;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+@media (max-width:900px){
+  .hero .hg,.passo,.seg,.oferta,.pub,.folhas{grid-template-columns:1fr}
+  .passo:nth-child(even) .txt{order:0}
+  .palco{min-height:auto;display:flex;justify-content:center;gap:0;padding:10px 0 0}
+  .palco .folha{position:relative;order:2;width:56%;top:auto;right:auto;margin-left:-36px;align-self:center}
+  .palco .cel{position:relative;width:46%;max-width:240px;z-index:2}
+  .provas,.rec,.dores{grid-template-columns:1fr 1fr}
+  .oferta{padding:32px 22px}
+  section{padding:56px 0}
+  .top .btn{display:none}
+  .fixo{display:block}
+}
+@media (max-width:520px){
+  .provas,.rec,.dores{grid-template-columns:1fr}
+  .dupla .cel{width:48%}
+  .dupla .cel:only-child{width:64%}
+  .cel{border-radius:30px;padding:8px}.cel img{border-radius:23px}
+  body{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media print{.top,.fixo,.ctas{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="w">
+    <a class="marca" href="#inicio" aria-label="NutriCore AI, início"><img src="img/nc.png" alt="" width="36" height="38"><span><b>NutriCore AI</b><small>Ciência. Nutrição. Tecnologia.</small></span></a>
+    <a class="btn pri js-wa" href="https://wa.me/5565999992007" target="_blank" rel="noopener">Quero testar</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="w hg">
+    <div>
+      <span class="selo">Convite para médicos e nutricionistas · fase de testes</span>
+      <h1>Do cálculo metabólico ao <span class="gold">plano alimentar visual em A4</span>, em poucos minutos.</h1>
+      <p class="lead">O NutriCore AI une calculadora metabólica, inteligência artificial e um plano com fotos dos alimentos que o paciente entende de primeira. Você confere, ajusta e entrega com o seu nome e o seu registro.</p>
+      <div class="ctas">
+        <a class="btn pri js-wa" href="https://wa.me/5565999992007" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>Quero meus 10 planos de teste</a>
+        <a class="btn" href="#como">Ver como funciona</a>
+      </div>
+      <p class="nota">Sem instalar nada. Funciona no celular, no tablet e no computador.</p>
+    </div>
+    <div class="palco" aria-hidden="true">
+      <img class="folha" src="img/a4-1.jpg" alt="" width="1200" height="1697">
+      <div class="cel"><img src="img/cel-a4.jpg" alt="" width="780" height="1688"></div>
+    </div>
+  </div>
+  <div class="w">
+    <div class="provas">
+      <div class="prova"><b>3 etapas</b><span>calcular, gerar e entregar</span></div>
+      <div class="prova"><b>3 opções</b><span>por refeição, com medida caseira</span></div>
+      <div class="prova"><b>Fotos</b><span>dos alimentos no próprio plano</span></div>
+      <div class="prova"><b>A4 e PDF</b><span>pronto para imprimir ou enviar</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="dor" aria-labelledby="h-dor">
+  <div class="w">
+    <p class="ey">O problema</p>
+    <h2 id="h-dor">Montar plano alimentar não deveria tomar a sua noite.</h2>
+    <div class="dores">
+      <div><b>Tempo que não volta</b><p>Calcular, distribuir macros, escrever opções e medidas caseiras, refeição por refeição, paciente por paciente.</p></div>
+      <div><b>Paciente que não entende</b><p>Listas longas em texto corrido viram papel esquecido na gaveta e dúvidas no seu WhatsApp.</p></div>
+      <div><b>Retrabalho em cada troca</b><p>Pedido de substituição, restrição esquecida, intolerância, horário diferente: tudo recomeça do zero.</p></div>
+    </div>
+    <p class="virada">O NutriCore AI faz o trabalho braçal. Você fica com a parte que exige o seu conhecimento: decidir e revisar.</p>
+  </div>
+</section>
+
+<section id="como" aria-labelledby="h-como">
+  <div class="w">
+    <p class="ey">Como funciona</p>
+    <h2 id="h-como">Três etapas, uma tela, nenhum retrabalho.</h2>
+
+    <div class="passo">
+      <div class="txt">
+        <span class="num">1</span>
+        <h3>Calculadora metabólica completa</h3>
+        <p class="lead">Digite peso, altura, idade e sexo. Com bioimpedância, use a massa livre de gordura.</p>
+        <ul>
+          <li><b>TMB por Harris-Benedict revisada e Katch-McArdle</b>, GET pelo fator de atividade</li>
+          <li><b>Déficit ou superávit</b> com um toque, e calorias definidas por você quando quiser</li>
+          <li><b>Metas em g/kg</b> de proteína, carboidrato e gordura</li>
+          <li><b>Restrições e condições clínicas</b>: lactose, glúten, doença celíaca, SII, bariátrico e outras</li>
+        </ul>
+      </div>
+      <div class="dupla"><div class="cel"><img src="img/cel-calculo.jpg" alt="Tela de resultados metabólicos do NutriCore AI no celular, paciente fictício" width="780" height="1688" loading="lazy"></div></div>
+    </div>
+
+    <div class="passo">
+      <div class="txt">
+        <span class="num">2</span>
+        <h3>A NutriCore AI escreve o plano</h3>
+        <p class="lead">Um toque em “Gerar” e, em cerca de 30 a 90 segundos, o plano completo chega pronto para conferir.</p>
+        <ul>
+          <li><b>Cinco ou seis refeições</b>, cada uma com 3 opções e medidas caseiras</li>
+          <li><b>Respeita o que você informou</b>: objetivo, restrições, preferências e rotina do paciente</li>
+          <li><b>Advertências e orientações</b> por condição clínica, já organizadas</li>
+          <li><b>Conferência automática</b> da aritmética de calorias e macros</li>
+        </ul>
+      </div>
+      <div class="dupla"><div class="cel"><img src="img/cel-gerar.jpg" alt="Etapa 2 do NutriCore AI no celular, com o resumo do cálculo metabólico e o botão Gerar" width="780" height="1688" loading="lazy"></div></div>
+    </div>
+
+    <div class="passo">
+      <div class="txt">
+        <span class="num">3</span>
+        <h3>Plano visual em A4, com a sua marca</h3>
+        <p class="lead">O texto vira um documento elegante, com foto de cada alimento, no padrão de consultório premium.</p>
+        <ul>
+          <li><b>Seu nome, CRM ou CRN, WhatsApp e logo</b> no cabeçalho e no rodapé</li>
+          <li><b>PDF A4, imagem PNG</b> ou cópia do texto para o prontuário</li>
+          <li><b>Tabela de equivalência</b> para substituições (base TACO)</li>
+          <li><b>Histórico</b> dos planos e pacientes, só seus</li>
+        </ul>
+      </div>
+      <div class="dupla">
+        <div class="cel"><img src="img/cel-texto.jpg" alt="Texto do plano gerado, no celular" width="780" height="1688" loading="lazy"></div>
+        <div class="cel"><img src="img/cel-a4.jpg" alt="Plano alimentar A4 com fotos, no celular" width="780" height="1688" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="a4" aria-labelledby="h-a4">
+  <div class="w">
+    <p class="ey">O que o seu paciente recebe</p>
+    <h2 id="h-a4">Um plano que dá vontade de seguir.</h2>
+    <p class="lead">Exemplo real gerado no NutriCore AI, com paciente e profissional fictícios. Toque para ampliar.</p>
+    <div class="folhas">
+      <figure><a href="img/a4-1.jpg" target="_blank" rel="noopener"><img src="img/a4-1.jpg" alt="Página 1 do plano alimentar: dados do paciente, metas, distribuição de macros e refeições com fotos" width="1200" height="1697" loading="lazy"></a><figcaption>Página 1 · metas, macros e refeições com fotos</figcaption></figure>
+      <figure><a href="img/a4-2.jpg" target="_blank" rel="noopener"><img src="img/a4-2.jpg" alt="Página 2 do plano alimentar: refeições restantes, estratégia, advertências clínicas e tabela de substituições" width="1200" height="1697" loading="lazy"></a><figcaption>Página 2 · advertências, orientações e substituições</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-pub">
+  <div class="w">
+    <p class="ey">Feito para quem atende</p>
+    <h2 id="h-pub">Para médicos e para nutricionistas.</h2>
+    <div class="pub">
+      <article>
+        <span class="tag">Médico</span>
+        <h3>Entregue o plano na própria consulta</h3>
+        <ul>
+          <li>Saia da consulta com o plano alimentar impresso ou no WhatsApp do paciente</li>
+          <li>Cálculo metabólico e condições clínicas no mesmo fluxo da sua avaliação</li>
+          <li>Texto pronto para colar no prontuário eletrônico</li>
+          <li>Mais valor percebido na consulta, sem aumentar o seu tempo de trabalho</li>
+        </ul>
+      </article>
+      <article>
+        <span class="tag">Nutricionista</span>
+        <h3>Ganhe tempo na parte repetitiva</h3>
+        <ul>
+          <li>Opções e medidas caseiras prontas para você revisar e ajustar</li>
+          <li>Substituições com tabela de equivalência já no documento</li>
+          <li>Atenda mais pacientes com o mesmo padrão de qualidade</li>
+          <li>Material visual que reforça a sua marca e a adesão do paciente</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="a4" aria-labelledby="h-rec">
+  <div class="w">
+    <p class="ey">Recursos</p>
+    <h2 id="h-rec">Tudo o que o dia a dia do consultório pede.</h2>
+    <div class="rec">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 7h8M8 11h2m3 0h3M8 15h2m3 0h3M8 18.5h2m3 0h3"/></svg><b>Calculadora metabólica</b><p>Harris-Benedict revisada, Katch-McArdle, GET, déficit e superávit.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg><b>Fotos dos alimentos</b><p>Cada opção de refeição ilustrada para o paciente reconhecer na hora.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="M12 8v4m0 3.5h.01"/></svg><b>Advertências clínicas</b><p>Intolerâncias, alergias e condições como bariátrico e diabetes no plano.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg><b>PDF A4 e PNG</b><p>Imprima, envie por WhatsApp ou salve. No iPhone, gera o PDF direto.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><b>Sua identidade</b><p>Nome, CRM ou CRN, WhatsApp e logo do profissional no documento.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg><b>Pacientes e histórico</b><p>Cadastro e planos anteriores sempre à mão, separados por profissional.</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-seg">
+  <div class="w seg">
+    <div>
+      <p class="ey">Responsabilidade</p>
+      <h2 id="h-seg">A decisão continua sendo sua.</h2>
+      <p class="lead">O NutriCore AI é uma ferramenta de apoio. Ele acelera o trabalho, mas quem define, revisa e assina o plano é o profissional de saúde.</p>
+    </div>
+    <ul>
+      <li><b>Você revisa antes de entregar</b>O plano gerado é um rascunho editável. Nada chega ao paciente sem passar por você.</li>
+      <li><b>Pacientes separados por profissional</b>Você vê apenas os seus pacientes. Nenhum outro usuário tem acesso a eles.</li>
+      <li><b>Acesso pessoal por código</b>Cada profissional recebe o próprio código, intransferível.</li>
+      <li><b>Cálculos determinísticos</b>As fórmulas metabólicas são calculadas pelo app, não pela IA. A IA escreve o cardápio.</li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="h-of">
+  <div class="w">
+    <div class="oferta">
+      <div>
+        <p class="ey">Convite</p>
+        <div class="big">10 planos</div>
+        <h2 id="h-of" style="margin-top:12px">para testar no seu consultório, sem custo.</h2>
+        <p class="lead">Terminou os 10? É só pedir mais. Queremos que você teste com calma, com os seus pacientes, no seu ritmo.</p>
+        <div class="ctas"><a class="btn pri js-wa" href="https://wa.me/5565999992007" target="_blank" rel="noopener">Quero participar</a></div>
+      </div>
+      <ol class="etapas">
+        <li><b>Chame no WhatsApp</b>Toque no botão e envie a mensagem já pronta.</li>
+        <li><b>Receba o link e o seu código</b>Acesso pessoal, liberado para você.</li>
+        <li><b>Assista ao tutorial e gere o primeiro plano</b>Um vídeo curto mostra o passo a passo completo.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="a4" aria-labelledby="h-faq">
+  <div class="w" style="max-width:820px">
+    <p class="ey">Perguntas frequentes</p>
+    <h2 id="h-faq" style="margin-bottom:28px">Antes de começar</h2>
+    <details><summary>Preciso instalar alguma coisa?</summary><p>Não. O NutriCore AI abre no navegador do celular, do tablet ou do computador. Basta o link e o seu código.</p></details>
+    <details><summary>O plano sai pronto para entregar?</summary><p>O plano sai completo, mas é um rascunho: você confere, ajusta o que quiser direto no texto e só então gera o PDF. A responsabilidade técnica continua sendo do profissional.</p></details>
+    <details><summary>Quem vê os dados dos meus pacientes?</summary><p>Somente você. Os pacientes ficam separados por profissional, e cada acesso usa um código pessoal. Para gerar o texto, o cálculo metabólico e os dados clínicos passam pelo serviço de IA, que não os guarda.</p></details>
+    <details><summary>Serve para nutricionista?</summary><p>Sim. O documento aceita CRM ou CRN, e o fluxo foi pensado para médicos e nutricionistas.</p></details>
+    <details><summary>Posso colocar a minha logo?</summary><p>Sim. Em “Meu perfil” você coloca nome, registro, WhatsApp e logo, que aparecem no plano.</p></details>
+    <details><summary>Quanto custa?</summary><p>No convite, você recebe 10 planos para testar sem custo e pode pedir mais quando terminar. Qualquer condição futura será combinada com você antes, sem cobrança surpresa.</p></details>
+    <details><summary>O NutriCore AI está em versão final?</summary><p>Ainda não. Ele está em fase de testes (BETA) e recebe melhorias frequentes a partir do retorno de quem usa. Por isso o seu teste é tão importante.</p></details>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="h-fim">
+  <div class="w" style="max-width:780px">
+    <img src="img/ad.png" alt="Logomarca Dr. Adriano Fabri Domingues" width="120" height="102" style="margin:0 auto 18px;width:96px">
+    <h2 id="h-fim">Seu próximo plano alimentar pode ficar pronto antes de o paciente sair da sala.</h2>
+    <p class="lead">Teste o NutriCore AI com 10 planos e decida com os seus próprios pacientes.</p>
+    <div class="ctas"><a class="btn pri js-wa" href="https://wa.me/5565999992007" target="_blank" rel="noopener">Quero meus 10 planos de teste</a></div>
+    <p class="nota">Atendimento pelo WhatsApp (65) 99999-2007 · <a href="convite-nutricore.pdf" download>baixar a apresentação em PDF</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <img src="img/ad.png" alt="" width="44" height="37">
+    <div>
+      <p><b>NutriCore AI</b> · by MedConecta Brasil · desenvolvido por Dr. Adriano Fabri Domingues, CRM-MT 8757.</p>
+      <p>Ferramenta de apoio ao profissional de saúde, em fase de testes (BETA). Não substitui a avaliação clínica e nutricional individualizada; o plano é definido e revisado pelo profissional responsável. Não possui validação clínica nem registro como dispositivo médico.</p>
+      <p>Imagens com paciente e profissional fictícios. © 2026 Dr. Adriano Fabri Domingues · MedConecta Brasil.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="fixo"><a class="btn pri js-wa" href="https://wa.me/5565999992007" target="_blank" rel="noopener">Quero meus 10 planos de teste</a></div>
+
+<script>
+(function(){
+  var txt="Olá, Dr. Adriano! Vi o convite do NutriCore AI e quero testar os 10 planos.\n\nNome:\nSou (médico/nutricionista):\nCRM ou CRN:\nCidade:";
+  var url="https://wa.me/5565999992007?text="+encodeURIComponent(txt);
+  document.querySelectorAll(".js-wa").forEach(function(a){a.href=url;});
+})();
+</script>
+</body>
+</html>
