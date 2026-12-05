@@ -109,6 +109,16 @@ footer p{margin:0 0 6px}
   .oferta .marcad{width:360px;right:-120px;top:auto;bottom:-60px;transform:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sim img{animation:none}.btn{transition:none}}
+
+.md-bg{position:fixed;inset:0;background:rgba(10,12,16,.62);z-index:90;display:none;align-items:flex-end;justify-content:center;padding:0}
+.md-bg.on{display:flex}
+.md{background:#fff;color:var(--ink);width:100%;max-width:480px;border-radius:22px 22px 0 0;padding:24px 22px 28px;max-height:92vh;overflow:auto}
+@media(min-width:600px){.md-bg{align-items:center;padding:20px}.md{border-radius:22px}}
+.md h3{margin:0 0 4px;font-size:24px;line-height:1.2}.md p{margin:0 0 16px;color:var(--mut);font-size:15px;line-height:1.45}
+.md label{display:block;font-size:14px;font-weight:600;margin:12px 0 5px}
+.md input,.md select{width:100%;min-height:50px;border:1px solid var(--line);border-radius:12px;padding:0 14px;font:16px Poppins,system-ui,sans-serif;background:#fff;color:var(--ink)}
+.md .btn{width:100%;margin-top:20px}.md .fechar{display:block;margin:12px auto 0;background:none;border:0;color:var(--mut);font:15px Poppins,system-ui,sans-serif;cursor:pointer;min-height:44px}
+.md .err{color:#b3392f;font-size:14px;margin-top:8px;min-height:18px}
 </style>
 </head>
 <body>
@@ -198,11 +208,37 @@ footer p{margin:0 0 6px}
 
 <div class="fixo"><a class="btn js-wa" href="https://wa.me/5565999992007" target="_blank" rel="noopener">Quero meus 10 planos de teste</a></div>
 
+
+<div class="md-bg" id="md-bg" role="dialog" aria-modal="true" aria-labelledby="md-t"><form class="md" id="md-f" autocomplete="on" novalidate>
+<h3 id="md-t">Quero meus 10 planos de teste</h3><p>Preencha seus dados e toque no botão: o WhatsApp abre com a mensagem pronta para o Dr. Adriano liberar o seu acesso.</p>
+<label for="md-nome">Nome completo</label><input id="md-nome" name="name" autocomplete="name" placeholder="Dra. Maria Souza">
+<label for="md-prof">Sou</label><select id="md-prof"><option>Médico(a)</option><option>Nutricionista</option></select>
+<label for="md-reg">CRM ou CRN</label><input id="md-reg" autocomplete="off" placeholder="CRM-MT 12345">
+<label for="md-fone">Seu WhatsApp (com DDD)</label><input id="md-fone" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(65) 99999-0000">
+<label for="md-cid">Cidade (opcional)</label><input id="md-cid" autocomplete="address-level2" placeholder="Cuiabá">
+<div class="err" id="md-err" aria-live="polite"></div>
+<button class="btn" type="submit">Abrir WhatsApp e enviar</button><button class="fechar" type="button" id="md-x">Cancelar</button>
+</form></div>
 <script>
 {
-  const txt="Olá, Dr. Adriano! Vi o convite do NutriCore AI e quero testar os 10 planos.\n\nNome:\nSou (médico/nutricionista):\nCRM ou CRN:\nCidade:";
-  const url="https://wa.me/5565999992007?text="+encodeURIComponent(txt);
-  document.querySelectorAll(".js-wa").forEach(a=>{a.href=url;});
+  const NUM="5565999992007", PAINEL="https://adrianodomingues.app/prescricao-metabolica/";
+  const bg=document.getElementById("md-bg"), f=document.getElementById("md-f"), err=document.getElementById("md-err"), q=id=>document.getElementById(id);
+  const abrir=()=>{bg.classList.add("on");setTimeout(()=>q("md-nome").focus(),50)}, fechar=()=>bg.classList.remove("on");
+  document.querySelectorAll(".js-wa").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();abrir()}));
+  q("md-x").addEventListener("click",fechar); bg.addEventListener("click",e=>{if(e.target===bg)fechar()});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")fechar()});
+  const b64=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+  f.addEventListener("submit",e=>{
+    e.preventDefault();
+    const nome=q("md-nome").value.replace(/\s+/g," ").trim(), prof=q("md-prof").value, reg=q("md-reg").value.trim(), fone=q("md-fone").value.trim(), cid=q("md-cid").value.trim(), dig=fone.replace(/\D/g,"");
+    if(nome.length<5||nome.indexOf(" ")<0){err.textContent="Digite o nome completo.";q("md-nome").focus();return}
+    if(reg.length<3){err.textContent="Informe o CRM ou CRN.";q("md-reg").focus();return}
+    if(dig.length<10||dig.length>13){err.textContent="Informe o WhatsApp com DDD.";q("md-fone").focus();return}
+    err.textContent="";
+    const link=PAINEL+"#convite="+b64({n:nome.slice(0,80),f:fone.slice(0,30),c:reg.slice(0,40),p:prof,t:cid.slice(0,40)});
+    const txt="Olá, Dr. Adriano! Vi o convite do NutriCore AI e quero testar os 10 planos.\n\nNome: "+nome+"\nSou: "+prof+"\nCRM ou CRN: "+reg+(cid?"\nCidade: "+cid:"")+"\nWhatsApp: "+fone+"\n\nPara liberar meu acesso (Dr. Adriano, toque no link):\n"+link;
+    window.location.href="https://wa.me/"+NUM+"?text="+encodeURIComponent(txt);
+  });
 }
 </script>
 </body>
